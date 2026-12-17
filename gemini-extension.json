@@ -1,0 +1,11 @@
+{
+  "name": "iquota-hotels",
+  "version": "1.0.0",
+  "description": "Search, quote and book independent hotels, apartments and villas with live prices. Book direct, pay at the property, 0% commission.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "iquota-hotels": {
+      "httpUrl": "https://iquota.io/mcp"
+    }
+  }
+}
