@@ -12,7 +12,7 @@ It connects to iQuota's remote MCP server, `https://iquota.io/mcp` (Streamable H
 
 ## Try it
 
-> Find a place to stay in Conil de la Frontera for two adults, 10–13 July.
+> Find a place to stay in Zahara de los Atunes for two adults, 10–17 July 2027.
 
 Tools: `search_hotels`, `get_hotel`, `check_rate`, `book_hotel`, `get_booking`, `cancel_booking`. To test bookings, use the destination "demo".
 
